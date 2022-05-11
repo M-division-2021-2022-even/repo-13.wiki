@@ -9,3 +9,11 @@ In industry, crushers are machines which use a metal surface to break or compres
 
 ### Some Paper Crushing Machines
 ![](https://5.imimg.com/data5/SN/YT/IO/SELLER-29331968/best-paper-shredder-machine-in-india-500x500.jpg)
+MECHANISM OF PAPER CUP CRUSHING MACHINE:-
+So primarily this machine has four electric motors and two medium sized wodden rods these wodden rods have a combination of gear on them. Now each rod is connected to two motors on tthe same as a result cups thrown into them will be crushed This entire setup is placed and fixed on a big plastic container which will collect the crushed cups.
+
+SI.NO.	COMPONENT	TYPE OF COMPONENT	MECHANISM	LINKS
+1.	Electric Motor	Electrical	Convert electrical energy into mechanicalL	
+2.	wodden rods	Wooden	used for combination of gears	
+3.	Thick cardboard gears	Mechanical	these gears will be used for crusing cups	
+4.	Large plastic container	Plastic	used for collecting the crushed paper cups	
