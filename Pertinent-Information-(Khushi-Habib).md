@@ -49,4 +49,5 @@ SI.NO.	COMPONENT	TYPE OF COMPONENT	MECHANISM	LINKS
 2.	wodden rods	Wooden	used for combination of gears	
 3.	Thick cardboard gears	Mechanical	these gears will be used for crusing cups	
 4.	Large plastic container	Plastic	used for collecting the crushed paper cups
+
 Wikipedia: https://en.wikipedia.org/wiki/Crusher	
