@@ -23,7 +23,7 @@
 1.                  Do you want the cups to be carried to the machine     No automatically by the conveyor belt
                     manually?                                              
 2.                  Do you want the reading of the crushed cups?          Crushed cups reading is not necessary
-3.                  Where do you want to store the crushed cups           Box
+3.                  Where do you want to store the crushed cups?           Box
 4.                  Do you want any music to be played y the machine?     Music to be necessarily not played?
 5.                  Do you want the machine to notify when the work is    Machine should notify
                     completed?   
