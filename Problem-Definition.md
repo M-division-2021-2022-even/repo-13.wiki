@@ -10,6 +10,7 @@
 
 ##  CONSTRAINTS:
 |Sl.no|Question|Answers|
+|-----|--------|-------|
 |1.|What is the budget?|Max 5000| 
 |2.|What is the time constraint?|3 months|
 |3.|What should be the weight of the machine?|5 kg|
@@ -20,6 +21,7 @@
 
 ##  FUNCTIONS:
 |sl.no|Questions|Answers|
+|-----|---------|-------|
 |1.|Do you want the cups to be carried to the machine manually?|No automatically by the conveyor belt|
 |2.|Do you want the reading of the crushed cups?|Crushed cups reading is not necessary|
 |3.|Where do you want to store the crushed cups?|Box|
@@ -30,4 +32,4 @@
 |8.|How many cups do you want to crush at once?|As many cups as possible to be crushed|         
 
 
-##                                         
+                                       
