@@ -10,6 +10,9 @@
 |7.| Should the machine be automatic or semi automatic?|Semi-automatic| 
 |8.| Personal use or Industrial use?|Personal|
 
+### Problem definition of objectives:
+Design  a semi automatic papercup crushing machine for its use at a cafeteria or a function to minimize the size of the cup during transportation and which can also be utilized for personal use.The machine should work on a switch and also be user friendly likely be portable and ecofriendly.
+
 ##  CONSTRAINTS:
 |Sl.no|Question|Answers|
 |-----|--------|-------|
@@ -20,6 +23,8 @@
 |5.|What should be the dimensions of the machine?|Max-1ft*1ft*1ft|
 |6.|In how many seconds the paper cup should be crushed?|Less than 30 seconds|
 
+### Problem definition of constraints:
+The papercup crushing machine should be in working model in 3 months.The dimensions of the machine should be 1ft*1ft*1ft maximum and the weight of the machine should be less than or equal to 5 kgs.The machine should crush the paper cups of dimensions 85mm by 60mm.The total cost of making the papercup crushing machine should be within Rs 5000.
 
 ##  FUNCTIONS:
 |Sl.no|Questions|Answers|
@@ -31,7 +36,13 @@
 |5.|Do you want the machine to notify when the work is completed?|Machine should notify|
 |6.|Whether the cups should be crushed or flattened?|Flattened|
 |7.|Do you want a horizontal or vertical paper cup crushing machine?|Anyway is fine but make sure that the crushed paper cup should occupy minimum space|
-|8.|How many cups do you want to crush at once?|As many cups as possible to be crushed|         
+|8.|How many cups do you want to crush at once?|As many cups as possible to be crushed| 
+
+### Problem definition of functions:
+The cups should be carried by the machine automatically.The cups have to be compressed by the machine.The machine should notify when the work is completed.The crushed cups should get stored in a disposal box.
+
+## Problem Definition:
+Design a semiautomatic paper cup crushing machine which will be used at a cafeteria or a function to minimize the size of the cups by compressing it and also for its easy transportation.The volume of machine should be 1ft*1ft*1ft maximum and should crush the paper cups of dimensions 85mm by 60mm.The machine should be in working model by 3 months.The machine should notify when the work is completed.The crushed cups should properly get stored in a disposal box.The total cost of the machine should be within Rs 5000.         
 
 
                                        
