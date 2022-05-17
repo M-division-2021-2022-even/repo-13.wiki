@@ -8,7 +8,7 @@
 |5.| Do you want the machine to be portable?|Yes|
 |6.| Should the machine be user friendly?|Yes|
 |7.| Should the machine be automatic or semi automatic?|Semi-automatic| 
-|8.| Personal use of Industrial use?|Personal|
+|8.| Personal use or Industrial use?|Personal|
 
 ##  CONSTRAINTS:
 |Sl.no|Question|Answers|
