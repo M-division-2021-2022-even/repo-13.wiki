@@ -7,6 +7,7 @@
 |4.| Why do you need this machine?|To minimize the size of the cup during transportation|
 |5.| Do you want the machine to be portable?|Yes|
 |6.| Should the machine be user friendly?|Yes|
+|7.| Should the machine be automatic or semi automatic?|Semi-automatic| 
 
 ##  CONSTRAINTS:
 |Sl.no|Question|Answers|
