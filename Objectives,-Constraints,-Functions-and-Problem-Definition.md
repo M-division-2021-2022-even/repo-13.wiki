@@ -1,7 +1,8 @@
 # OBJECTIVES:
-|Sl.no|               Questions                     |                      Answers             
-1.                   For personal use or industrial use?                   Personal
-2.                   Switch or battery?                                    Switch
+|Sl.no|               Questions                         |                      Answers                                          |    
+|-----|-------------------------------------------------|-----------------------------------------------------------------------|       
+1. | For personal use or industrial use? | Personal |
+2.                  | Switch or battery?  |                                  Switch|
 3.                   What type should be used?                             Hard fibre
 4.                   Why do you need this machine?                         To minimize the size of the cup during transportation
 5.                   Do you want the machine to be portable?               Yes
