@@ -42,7 +42,7 @@ The papercup crushing machine should be in working model in 3 months.The dimensi
 The cups should be carried by the machine automatically.The cups have to be compressed by the machine.The machine should notify when the work is completed.The crushed cups should get stored in a disposal box.
 
 ## Problem Definition:
-Design a semiautomatic paper cup crushing machine which will be used at a cafeteria or a function to minimize the size of the cups by compressing it and also for its easy transportation.The volume of machine should be 1ft*1ft*1ft maximum and should crush the paper cups of dimensions 85mm by 60mm.The machine should be in working model by 3 months.The machine should notify when the work is completed.The crushed cups should properly get stored in a disposal box.The total cost of the machine should be within Rs 5000.         
+Design a semiautomatic paper cup crushing machine which will be used at a cafeteria or a function to minimize the size of the cups by compressing it and also for its easy transportation.The volume of machine should be 1ftX1ftX1ft maximum and should crush the paper cups of dimensions 85mm by 60mm.The machine should be in working model by 3 months.The machine should notify when the work is completed.The crushed cups should properly get stored in a disposal box.The total cost of the machine should be within Rs 5000.         
 
 
                                        
