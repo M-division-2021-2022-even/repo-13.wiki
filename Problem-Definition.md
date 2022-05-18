@@ -20,11 +20,11 @@ Design  a semi automatic papercup crushing machine for its use at a cafeteria or
 |2.|What is the time constraint?|3 months|
 |3.|What should be the weight of the machine?|5 kg|
 |4.|What should be the dimensions of the cup?|85mm by 60 mm|
-|5.|What should be the dimensions of the machine?|Max-1ft*1ft*1ft|
+|5.|What should be the dimensions of the machine?|Max-1ftX1ftX1ft|
 |6.|In how many seconds the paper cup should be crushed?|Less than 30 seconds|
 
 ### Problem definition of constraints:
-The papercup crushing machine should be in working model in 3 months.The dimensions of the machine should be 1ft*1ft*1ft maximum and the weight of the machine should be less than or equal to 5 kgs.The machine should crush the paper cups of dimensions 85mm by 60mm.The total cost of making the papercup crushing machine should be within Rs 5000.
+The papercup crushing machine should be in working model in 3 months.The dimensions of the machine should be 1ftX1ftX1ft maximum and the weight of the machine should be less than or equal to 5 kgs.The machine should crush the paper cups of dimensions 85mm by 60mm.The total cost of making the papercup crushing machine should be within Rs 5000.
 
 ##  FUNCTIONS:
 |Sl.no|Questions|Answers|
