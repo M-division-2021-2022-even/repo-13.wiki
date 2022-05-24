@@ -1,19 +1,18 @@
 ## OBJECTIVES:
 |Sl.no|Questions|Answers|    
 |-----|---------|-------|       
-|1.| Sensor or button to start?|Sensor|
-|2.| Switch or battery?|Switch|
-|3.| Where do you want to store the crushed cups?|Disposal box|
-|4.| Why do you need this machine?|To minimize the size of the cup during transportation|
-|5.| Do you want the machine to be portable?|Yes|
-|6.| Should the machine be user friendly?|Yes|
-|7.| Should the machine be automatic or semi automatic?|Semi-automatic| 
-|8.| Do you need something to carry the paper cups to the crusher automatically?|Yes|
-|9.| Where do you want to use this machine?|In cafeteria|
-|10.|Do you want a horizontal or vertical paper cup crushing machine?|Anyway is fine but make sure that the crushed paper cup should occupy minimum space|
+|1.| Switch or battery?|Switch|
+|2.| Where do you want to store the crushed cups?|Disposal box|
+|3.| Why do you need this machine?|To minimize the size of the cup during transportation|
+|4.| Do you want the machine to be portable?|Yes|
+|5.| Should the machine be user friendly?|Yes|
+|6.| Should the machine be automatic or semi automatic?|Semi-automatic| 
+|7.| Do you need something to carry the paper cups to the crusher automatically?|Yes|
+|8.| Where do you want to use this machine?|In cafeteria|
+|9.|Do you want a horizontal or vertical paper cup crushing machine?|Anyway is fine but make sure that the crushed paper cup should occupy minimum space|
 
 ### Problem definition of objectives:
-Design  a semi automatic papercup crushing machine for its use at a cafeteria to minimize the size of the cup during transportation.The machine should work on a switch and also be user friendly likely be portable.
+Design  a semi automatic papercup crushing machine for its use at a cafeteria to minimize the size of the cup during transportation.The machine should be operated by switch.The paper cups should be carried to the crusher automatically and should be stored in a disposal box.The machine should be user friendly and portable.
 
 ##  CONSTRAINTS:
 |Sl.no|Question|Answers|
@@ -41,7 +40,7 @@ The papercup crushing machine should be in working model in 3 months.The dimensi
 |7.|How many cups do you want to crush at once?|As many cups as possible to be crushed| 
 
 ### Problem definition of functions:
-The cups should be carried by the machine automatically.The cups have to be compressed by the machine.The machine should notify when the work is completed.The crushed cups should get stored in a disposal box.
+The machine should play aesthetic music while the cups are carried to the crusher.This machine is used in order to minimize the size of the cup during transportation as these cups will be flattened by the crusher.The crusher should sense the cups when it is near to it.It should notify when the work is completed as well as read the number of crushed cups.
 
 ## Problem Definition:
 Design a semiautomatic paper cup crushing machine which will be used at a cafeteria or a function to minimize the size of the cups by compressing it and also for its easy transportation.The volume of machine should be 1ftX1ftX1ft maximum and should crush the paper cups of dimensions 85mm by 60mm.The machine should be in working model by 3 months.The machine should notify when the work is completed.The crushed cups should properly get stored in a disposal box.The total cost of the machine should be within Rs 5000.         
