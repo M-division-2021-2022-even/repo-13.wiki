@@ -4,7 +4,17 @@ A cafeteria serves beverages in paper cups and they simply dispose these cups in
 ## 1.1 Question and answer
    |                          Table 1:Question and answer                                                                                          |
    |-----------------------------------------------------------------------------------------------------------------------------------------------|
-   |Sl.no|
+   
+   |Sl.no|Questions|Answer|Objective/Function/Constraint|
+   |------|--------|------|-----------------------------|
+   |1.|What is your budget?|Max-Rs4000|Constraint|
+   |2.|How many cups do you want to crush at once|One cup|Constraint|
+   |3.|Do you need a sensor or button to start?|Sensor|Objective|
+   |4.|Do you need something to carry the paper cups to the crusher automatically?|Yes|Objective|
+   |5.|What is the time constraint?|3 Months|Constraint|
+   |6.|What should be the weight of the machine?|5-kg|Constraint|
+   |7.|What will be the dimensions of the machine?|1ftx1ftx1ft|Constraint|
+ 
 ## OBJECTIVES:
 |Sl.no|Questions|Answers|    
 |-----|---------|-------|       
