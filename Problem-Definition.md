@@ -2,8 +2,8 @@
 A cafeteria serves beverages in paper cups and they simply dispose these cups into the disposal box which holds lot of space.In order to minimize the space occupied by the disposal he wants semi automatic paper cup crushing machine.
 
 ## 1.1 Question and answer
-   |                          Table 1:Question and answer                                                                                          |
-   |-----------------------------------------------------------------------------------------------------------------------------------------------|
+                                 |Table 1:Question and answer|                                                                                          
+                                 |---------------------------|
    
    |Sl.no|Questions|Answer|Objective/Function/Constraint|
    |------|--------|------|-----------------------------|
@@ -16,7 +16,19 @@ A cafeteria serves beverages in paper cups and they simply dispose these cups in
    |7.|What will be the dimensions of the machine?|1ftx1ftx1ft|Constraint|
    |8.|What should be the dimensions of the machine|Max-1ftX1ftX1ft|Constraint|
    |9.|Should the machine sense when a cup is near the cup crusher?|yes|Functions|
-   |10.|Power operated or battery operated|
+   |10.|Power operated or battery operated|Switch operated|Objective|
+   |11.|Where do you want to store the crushed cups?|Disposal box|Objective|
+   |12.|Do you want the indication of the crushed cups?|Yes|Functions|
+   |13.|Should the machine play any aesthetic music?|Yes|Functions|
+   |14.|Why do you need this machine?|To minimize the size of the cups during transportation|Functions|
+   |15.|Do you want the machine to be portable?|Yes|Objective|
+   |16.|Should the machine be user friendly?|Yes|Objective|
+   |17.|Should machine crush the cups in flattened form or shredded form?|Flattened|Functions|
+   |18.|Do you want the machine to notify when the work is done?|Yes|Functions|
+   |19.|Where do you want to use the machine|Cafeteria|Objective|
+   |20.|Do you want the reading of the crushed cups?|Yes|Functipns|
+   |21.|In how many seconds the paper cup should the crush the cup|30 seconds|Constraint|
+
  
 ## OBJECTIVES:
 |Sl.no|Questions|Answers|    
