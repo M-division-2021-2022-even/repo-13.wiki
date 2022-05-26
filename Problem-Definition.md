@@ -29,8 +29,20 @@ A cafeteria serves beverages in paper cups and they simply dispose these cups in
    |20.|Do you want the reading of the crushed cups?|Yes|Functipns|
    |21.|In how many seconds the paper cup should the crush the cup|30 seconds|Constraint|
 
+## 1.2 Basic Survey and Requirements
+|Table 2:Observation from a literature survey|
+|--------------------------------------------|
+
+|Sl.no|Observations from the survey|Requirements|
+|-----|----------------------------|------------|
+|1.|Weight of the machine|It should be easy to carry and portable|
+|2.|No of operations|It should work for atleast 8-10 attempts|
+|3.|Cost|The machine should be built in less money|
+|4.|No of paper cups to be crushed|1 paper cup to be crushed at once|
+|5.|Materials to be used|Materials should be non toxic,non metal and should be less weight|
+
  
-## Identifying Client's Objectives
+## 1.3 Identifying Client's Objectives
  Step 1:Prepare a list of design objectives
  |Table 3:Objectives identified|
  |-----------------------------|
@@ -48,7 +60,7 @@ A cafeteria serves beverages in paper cups and they simply dispose these cups in
 ### Problem definition of objectives:
 Design  a semi automatic papercup crushing machine for its use at a cafeteria to minimize the size of the cup during transportation.The machine should be operated by switch.The paper cups should be carried to the crusher automatically and should be stored in a disposal box.The machine should be user friendly and portable.
 
-## Identify CONSTRAINTS
+## 1.4 Identify CONSTRAINTS
 Step 1:Prepare a list of design constraints
 |Table 4:Identified constraints|
 |------------------------------|
@@ -66,7 +78,7 @@ Step 1:Prepare a list of design constraints
 ### Problem definition of constraints:
 Design a semi automatic paper cup crushing machine which should be in working model in 3 months.The dimensions of the machine should be 1ftX1ftX1ft maximum and the weight of the machine should be less than or equal to 5 kgs.The machine should crush the paper cups of dimensions 85mm by 60mm.The total cost of making the papercup crushing machine should be within Rs 4000.
 
-## Identify FUNCTIONS:
+## 1.5 Identify FUNCTIONS:
 Step 1:Prepare a list of design functions
 |Table 5:Identified functions|
 |----------------------------|
