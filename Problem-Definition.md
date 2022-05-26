@@ -1,9 +1,9 @@
 # Need Statement:
 A cafeteria serves beverages in paper cups and they simply dispose these cups into the disposal box which holds lot of space.In order to minimize the space occupied by the disposal he wants semi automatic paper cup crushing machine.
 
-## 1.1 Question and answer
-                                 |Table 1:Question and answer|                                                                                          
-                                 |---------------------------|
+## 1.1 Question and answers
+ |Table 1:Question and answer|                                                                                                                            
+ |---------------------------|
    
    |Sl.no|Questions|Answer|Objective/Function/Constraint|
    |------|--------|------|-----------------------------|
