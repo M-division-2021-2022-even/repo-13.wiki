@@ -30,9 +30,13 @@ A cafeteria serves beverages in paper cups and they simply dispose these cups in
    |21.|In how many seconds the paper cup should the crush the cup|30 seconds|Constraint|
 
  
-## OBJECTIVES:
-|Sl.no|Questions|Answers|    
-|-----|---------|-------|       
+## Identifying Client's Objectives
+ Step 1:Prepare a list of design objectives
+ |Table 3:Objectives identified|
+ |-----------------------------|
+
+|Sl.no|Questions|    
+|-----|---------|       
 |1.| Should the machine be power operated or battery operated?|Switch|
 |2.| Where do you want to store the crushed cups?|Disposal box|
 |3.| Do you want the machine to be portable?|Yes|
@@ -44,29 +48,37 @@ A cafeteria serves beverages in paper cups and they simply dispose these cups in
 ### Problem definition of objectives:
 Design  a semi automatic papercup crushing machine for its use at a cafeteria to minimize the size of the cup during transportation.The machine should be operated by switch.The paper cups should be carried to the crusher automatically and should be stored in a disposal box.The machine should be user friendly and portable.
 
-##  CONSTRAINTS:
-|Sl.no|Question|Answers|
-|-----|--------|-------|
-|1.|What is the budget?|Max 4000| 
-|2.|What is the time constraint?|3 months|
-|3.|What should be the weight of the machine?|5 kg|
-|4.|What should be the dimensions of the cup?|85mm by 60 mm|
-|5.|What should be the dimensions of the machine?|Max-1ftX1ftX1ft|
-|6.|In how many seconds the paper cup should be crushed?|Less than 30 seconds|
+## Identify CONSTRAINTS
+Step 1:Prepare a list of design constraints
+|Table 4:Identified constraints|
+|------------------------------|
+
+|Sl.no|Question|
+|-----|--------|
+|1.|What is the budget?| 
+|2.|What is the time constraint?|
+|3.|What should be the weight of the machine?|
+|4.|What should be the dimensions of the cup?|
+|5.|What should be the dimensions of the machine?|
+|6.|In how many seconds the paper cup should be crushed?|
 
 
 ### Problem definition of constraints:
 Design a semi automatic paper cup crushing machine which should be in working model in 3 months.The dimensions of the machine should be 1ftX1ftX1ft maximum and the weight of the machine should be less than or equal to 5 kgs.The machine should crush the paper cups of dimensions 85mm by 60mm.The total cost of making the papercup crushing machine should be within Rs 4000.
 
-##  FUNCTIONS:
-|Sl.no|Questions|Answers|
-|-----|---------|-------|
-|1.|Do you want the reading of the crushed cups?|Yes|
-|2.|Should the machine play any aesthetic music?|Yes|
-|3.|Should the machine sense when the cup is near to the cup crusher?|Yes|
-|4.|Do you want the machine to notify when the work is completed?|Machine should notify|
-|5.|Should machine crush the cups in flattened form or shredded form?|Flattened|
-|6.|Why do you need this machine?|To minimize the size of the cup during transportation|
+## Identify FUNCTIONS:
+Step 1:Prepare a list of design functions
+|Table 5:Identified functions|
+|----------------------------|
+
+|Sl.no|Questions|
+|-----|---------|
+|1.|Do you want the reading of the crushed cups?|
+|2.|Should the machine play any aesthetic music?|
+|3.|Should the machine sense when the cup is near to the cup crusher?|
+|4.|Do you want the machine to notify when the work is completed?|
+|5.|Should machine crush the cups in flattened form or shredded form?|
+|6.|Why do you need this machine?|
  
 
 ### Problem definition of functions:
