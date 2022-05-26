@@ -2,8 +2,7 @@
 A cafeteria serves beverages in paper cups and they simply dispose these cups into the disposal box which holds lot of space.In order to minimize the space occupied by the disposal he wants semi automatic paper cup crushing machine.
 
 ## 1.1 Question and answers
- |Table 1:Question and answer|                                                                                                                            
- |---------------------------|
+           Table 1:Question and answer                                                                                                                          
    
    |Sl.no|Questions|Answer|Objective/Function/Constraint|
    |------|--------|------|-----------------------------|
@@ -30,8 +29,7 @@ A cafeteria serves beverages in paper cups and they simply dispose these cups in
    |21.|In how many seconds the paper cup should the crush the cup|30 seconds|Constraint|
 
 ## 1.2 Basic Survey and Requirements
-|Table 2:Observation from a literature survey|
-|--------------------------------------------|
+            Table 2:Observation from a literature survey
 
 |Sl.no|Observations from the survey|Requirements|
 |-----|----------------------------|------------|
@@ -44,8 +42,7 @@ A cafeteria serves beverages in paper cups and they simply dispose these cups in
  
 ## 1.3 Identifying Client's Objectives
  Step 1:Prepare a list of design objectives
- |Table 3:Objectives identified|
- |-----------------------------|
+           Table 3:Objectives identified
 
 |Sl.no|Questions|    
 |-----|---------|       
@@ -62,8 +59,7 @@ Design  a semi automatic papercup crushing machine for its use at a cafeteria to
 
 ## 1.4 Identify CONSTRAINTS
 Step 1:Prepare a list of design constraints
-|Table 4:Identified constraints|
-|------------------------------|
+         Table 4:Identified constraints
 
 |Sl.no|Question|
 |-----|--------|
@@ -80,8 +76,7 @@ Design a semi automatic paper cup crushing machine which should be in working mo
 
 ## 1.5 Identify FUNCTIONS:
 Step 1:Prepare a list of design functions
-|Table 5:Identified functions|
-|----------------------------|
+         Table 5:Identified functions
 
 |Sl.no|Questions|
 |-----|---------|
